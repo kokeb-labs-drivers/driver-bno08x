@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_round6.cpp
  * @brief The start-up window across a clock wrap, a stale notification in Faulted, each half of

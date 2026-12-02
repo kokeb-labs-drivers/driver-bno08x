@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-bno08x authors
 # A project outside the source tree that uses only the installed package:
 # find_package(bno08x) and bno08x::bno08x. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

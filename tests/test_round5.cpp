@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_round5.cpp
  * @brief The duplex read of an SPI write that restarts the session, sequence numbers that start

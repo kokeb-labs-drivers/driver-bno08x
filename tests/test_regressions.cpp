@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_regressions.cpp
  * @brief Faults found by the independent reviews, each kept as a directed test: long Poll() gaps,

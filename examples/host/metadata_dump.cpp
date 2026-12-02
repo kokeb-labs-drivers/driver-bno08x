@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file metadata_dump.cpp
  * @brief Read the per-sensor metadata record: ranges, resolution and the fastest and slowest rates.

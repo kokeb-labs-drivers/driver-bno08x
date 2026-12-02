@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file calibration.cpp
  * @brief Choose which calibrations run, read the choice back and save the result.

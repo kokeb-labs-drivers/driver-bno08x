@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file bno08x_rig.hpp
  * @brief Ports for every transport that connect the driver to the hub model, a fault injector and
@@ -12,6 +14,7 @@
 #include <string>
 #include <vector>
 
+#include "../bit_cast_compat.hpp"
 #include "bno08x.hpp"
 #include "bno08x_hub_model.hpp"
 
@@ -273,7 +276,7 @@ public:
     if (w_.uart_drop_tx) {
       return false;
     }
-    mib.push_back(std::bit_cast<char>(b));
+    mib.push_back(kb_test_compat::BitCast<char>(b));
     return true;
   }
   std::string mib;

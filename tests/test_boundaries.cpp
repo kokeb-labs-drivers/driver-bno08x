@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_boundaries.cpp
  * @brief Every bound at its exact edge: the time limits at the Poll() that reaches them, buffers

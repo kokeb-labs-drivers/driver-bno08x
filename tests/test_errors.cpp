@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_errors.cpp
  * @brief The error set: `DeviceIdMismatch` and `Crc` exist as base values and are never returned.

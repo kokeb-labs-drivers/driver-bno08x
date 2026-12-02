@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file fault_tolerance.cpp
  * @brief A failing bus and a silent hub: the driver reports, counts and recovers; it never blocks.

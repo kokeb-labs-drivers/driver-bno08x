@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file port_without_now.cpp
  * @brief Must NOT compile: an I2C port without `NowUs` does not satisfy `HubPort`.

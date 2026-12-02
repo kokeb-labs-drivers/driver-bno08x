@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file fuzz_bno08x.cpp
  * @brief Fuzz target: the driver over a link whose bytes the fuzzer controls, on every transport.

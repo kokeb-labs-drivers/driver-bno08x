@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file hook_narrowed_parameter.cpp
  * @brief Must NOT compile: a required hook with a narrowed parameter (`uint8_t` length) does not

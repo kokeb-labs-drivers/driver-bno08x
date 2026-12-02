@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file esp32_bno08x_port.hpp
  * @brief ESP-IDF I2C port for the BNO08x driver: i2c_master for the bus, GPIO for NRST and H_INTN,

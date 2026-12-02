@@ -531,7 +531,7 @@ inline constexpr uint8_t kTagExtra =
 /// Maps a ChannelName string onto the channel role index it names; `kChannelCount` when unknown.
 [[nodiscard]] constexpr std::size_t ChannelRole(std::span<const uint8_t> name) noexcept {
   const auto is = [&name](const char* s) noexcept {
-    const auto at = [s](std::size_t k) noexcept { return std::bit_cast<uint8_t>(s[k]); };
+    const auto at = [s](std::size_t k) noexcept { return detail::BitCast<uint8_t>(s[k]); };
     std::size_t i = 0;
     while ((i < name.size()) && (at(i) != 0U) && (name[i] == at(i))) {
       ++i;

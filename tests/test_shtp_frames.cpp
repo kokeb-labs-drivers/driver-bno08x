@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_shtp_frames.cpp
  * @brief The SHTP engine on its own: headers, rules V1 to V12, UART framing and the advertisement.
@@ -8,6 +10,7 @@
 #include <string_view>
 #include <vector>
 
+#include "bit_cast_compat.hpp"
 #include "bno08x.hpp"
 #include "test_harness.hpp"
 
@@ -22,7 +25,7 @@ using V = std::vector<uint8_t>;
 V Str(std::string_view s) {
   V out;
   for (const char c : s) {
-    out.push_back(std::bit_cast<uint8_t>(c));
+    out.push_back(kb_test_compat::BitCast<uint8_t>(c));
   }
   return out;
 }
@@ -327,7 +330,7 @@ template <std::size_t N>
 std::array<uint8_t, N> Name(const char (&s)[N]) {
   std::array<uint8_t, N> a{};
   for (std::size_t i = 0; i < N; ++i) {
-    a[i] = std::bit_cast<uint8_t>(s[i]);
+    a[i] = kb_test_compat::BitCast<uint8_t>(s[i]);
   }
   return a;
 }
