@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_frs.cpp
  * @brief FRS read, write, erase, verify, statuses and metadata.

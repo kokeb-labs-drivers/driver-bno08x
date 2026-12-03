@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_units.cpp
  * @brief Helpers that need no hub: Euler angles, typed FRS records, mounting quaternions, the

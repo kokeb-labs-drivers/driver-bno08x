@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_kconfig.cpp
  * @brief KconfigDefaults() and KconfigLimits: the defaults without Kconfig, and menuconfig values

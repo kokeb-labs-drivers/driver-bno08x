@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_support.hpp
  * @brief Helpers shared by the host tests: configurations, operation waits and report builders.
@@ -9,6 +11,7 @@
 #include <initializer_list>
 #include <string_view>
 
+#include "bit_cast_compat.hpp"
 #include "bno08x.hpp"
 #include "model/bno08x_rig.hpp"
 #include "test_harness.hpp"
@@ -54,7 +57,7 @@ inline Bytes B(std::initializer_list<uint8_t> v) {
 inline Bytes AsBytes(std::string_view s) {
   Bytes out;
   for (const char c : s) {
-    out.push_back(std::bit_cast<uint8_t>(c));
+    out.push_back(kb_test_compat::BitCast<uint8_t>(c));
   }
   return out;
 }

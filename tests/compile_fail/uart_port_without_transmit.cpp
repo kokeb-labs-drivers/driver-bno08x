@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file uart_port_without_transmit.cpp
  * @brief Must NOT compile: a UART-SHTP port with no transmit hook does not satisfy `HubPort`.

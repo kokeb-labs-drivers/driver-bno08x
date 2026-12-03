@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-bno08x authors
 # =============================================================================
 # BNO08x driver: host examples (any PC, no hardware)
 # =============================================================================

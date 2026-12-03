@@ -1942,7 +1942,7 @@ void Bno08x<Port, Limits>::parseMetadata(uint16_t record, uint8_t sensor) noexce
       break;
     }
     m.vendor_id[i] =
-        std::bit_cast<char>(static_cast<uint8_t>((w[word] >> (8U * (i % 4U))) & 0xFFU));
+        detail::BitCast<char>(static_cast<uint8_t>((w[word] >> (8U * (i % 4U))) & 0xFFU));
   }
   m.valid = true;
   metadata_[sensor] = m;

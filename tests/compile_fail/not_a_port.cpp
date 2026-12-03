@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file not_a_port.cpp
  * @brief Must NOT compile: a class that does not derive from `HubInterface` is not a port.

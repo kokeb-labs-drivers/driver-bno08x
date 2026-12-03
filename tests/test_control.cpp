@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_control.cpp
  * @brief Set and get feature, flush, product ID, executable channel, queue limits and validation.

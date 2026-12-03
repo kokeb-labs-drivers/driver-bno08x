@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file step_counter.cpp
  * @brief The step counter reports a 16-bit count that wraps; compare counts with a difference.

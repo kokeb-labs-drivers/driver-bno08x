@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_timestamps.cpp
  * @brief Sample times: base timestamp, delay, rebase, overflow, batching and the interrupt time

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_commands.cpp
  * @brief SH-2 commands: tare, calibration, DCD, counters, errors, oscillator, initialise, wheel,

@@ -11,12 +11,37 @@
 #ifndef BNO08X_DETAIL_HPP
 #define BNO08X_DETAIL_HPP
 
+#include <bit>
 #include <concepts>
 #include <cstdint>
 #include <limits>
 #include <type_traits>
 
 namespace bno08x::detail {
+
+/**
+ * @brief The bits of one byte-sized value as another, `std::bit_cast` where the standard library
+ * has it.
+ * @details GCC 10 and Clang 13, the declared compiler floor, have no `std::bit_cast`; there the two
+ * types are integers of one size and the conversion is the modular one of the language (the bits
+ * are the same in two's complement), so the result is still usable in a constant expression.
+ * @tparam To The result type.
+ * @tparam From The argument type, as large as `To`.
+ * @param from The value.
+ * @return The value of the same bits as `To`.
+ */
+template <typename To, typename From>
+[[nodiscard]] constexpr To BitCast(const From& from) noexcept {
+  static_assert(sizeof(To) == sizeof(From), "the two types are of one size");
+#if (defined(__clang__) && (__clang_major__ < 14)) ||                                              \
+    (defined(__GNUC__) && !defined(__clang__) && (__GNUC__ < 11))
+  static_assert(std::is_integral_v<To> && std::is_integral_v<From>,
+                "the fallback converts integers");
+  return static_cast<To>(from);
+#else
+  return std::bit_cast<To>(from);
+#endif
+}
 
 /**
  * @brief Reached only when a `_u8`, `_u16` or `_u32` literal does not fit its type: it is never

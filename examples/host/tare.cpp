@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file tare.cpp
  * @brief Tare the heading now, then make it survive a restart.

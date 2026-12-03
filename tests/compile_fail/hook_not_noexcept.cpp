@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file hook_not_noexcept.cpp
  * @brief Must NOT compile: a required hook that is not `noexcept` does not satisfy `HubPort`.

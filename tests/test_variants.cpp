@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_variants.cpp
  * @brief BNO080, BNO085 and BNO086: what the configured variant changes (and what it does not).

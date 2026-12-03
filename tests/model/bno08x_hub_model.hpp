@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file bno08x_hub_model.hpp
  * @brief An independent model of a BNO08x sensor hub: SHTP engine, SH-2 control channel, FRS,
@@ -11,6 +13,7 @@
 #ifndef BNO08X_HUB_MODEL_HPP
 #define BNO08X_HUB_MODEL_HPP
 
+#include "../bit_cast_compat.hpp"
 #include <algorithm>
 #include <bit>
 #include <cstddef>
@@ -276,7 +279,7 @@ public:
     if (k.rvc_banner) {
       const std::string_view banner = "BNO086 RVC ready\r\n";
       for (const char ch : banner) {
-        uart_out_.push_back(std::bit_cast<uint8_t>(ch));
+        uart_out_.push_back(kb_test_compat::BitCast<uint8_t>(ch));
       }
     }
   }
@@ -291,7 +294,7 @@ public:
     if (ok && (k.rvc_input_cs != 2)) {
       uint8_t x = 0;
       for (std::size_t i = 1; i < star; ++i) {
-        x = static_cast<uint8_t>(x ^ std::bit_cast<uint8_t>(text[i]));
+        x = static_cast<uint8_t>(x ^ kb_test_compat::BitCast<uint8_t>(text[i]));
       }
       const uint32_t want = (k.rvc_input_cs == 0) ? x : 0x87U;
       ok = (std::stoul(text.substr(star + 1U), nullptr, 16) == want);
@@ -980,7 +983,7 @@ inline Bytes Hub::metadataWords(uint8_t sensor) const {
   }
   const std::string_view vid = "Vendor-ID-";
   for (uint32_t i = 0; i < 12U; ++i) {
-    w.push_back(std::bit_cast<uint8_t>(vid[i % vid.size()]));
+    w.push_back(kb_test_compat::BitCast<uint8_t>(vid[i % vid.size()]));
   }
   return w;
 }

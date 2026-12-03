@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_edges.cpp
  * @brief Boundaries the other tests do not reach: the resync threshold, cargo before the

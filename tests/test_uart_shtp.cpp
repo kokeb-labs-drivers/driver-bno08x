@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-bno08x authors
 /**
  * @file test_uart_shtp.cpp
  * @brief UART-SHTP: flags, escapes, protocol IDs, the BSN token and the 100 us byte gap.
