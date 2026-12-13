@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_i2c.cpp
  * @brief I2C transport: read sizing, continuation, empty polls, gating on H_INTN, faults.

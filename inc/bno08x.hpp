@@ -1,7 +1,7 @@
 /**
  * @file bno08x.hpp
  * @brief BNO08x driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `bno08x::Bno08x<Port>` drives one CEVA BNO080, BNO085 or BNO086 smart sensor hub through a

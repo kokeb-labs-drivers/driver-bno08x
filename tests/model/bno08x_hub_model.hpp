@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file bno08x_hub_model.hpp
  * @brief An independent model of a BNO08x sensor hub: SHTP engine, SH-2 control channel, FRS,

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file spi_gyro_rv.cpp
  * @brief SPI with H_INTN and WAKE: the gyro-integrated rotation vector arrives on its own channel.

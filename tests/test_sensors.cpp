@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_sensors.cpp
  * @brief Decoding of every sensor report from hand-built bytes, accuracy, latest samples, the event

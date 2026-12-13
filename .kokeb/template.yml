@@ -12,7 +12,7 @@ description: "C++20 driver for the CEVA BNO080, BNO085 and BNO086 smart sensor h
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-bno08x"
-author: "The driver-bno08x authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://www.ceva-ip.com/wp-content/uploads/BNO080_085-Datasheet.pdf"
 platforms: [host, esp32]

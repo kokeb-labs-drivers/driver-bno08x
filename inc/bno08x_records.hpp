@@ -2,7 +2,7 @@
  * @file bno08x_records.hpp
  * @brief Typed codecs of the FRS records whose layout the documents give (RM S4), the 24 mounting
  * quaternions of the data sheet and the calibration procedure helper.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Every codec turns a record into its 32-bit words and back, with the Q points of the reference

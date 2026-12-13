@@ -2,7 +2,7 @@
  * @file bno08x_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` and the buffer `Limits` built from `CONFIG_BNO08X_*`
  * options.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Include this header only where you want menuconfig to choose the defaults; the driver never

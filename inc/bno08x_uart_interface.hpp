@@ -2,7 +2,7 @@
  * @file bno08x_uart_interface.hpp
  * @brief What the BNO08x needs from the UART link (handbook KB-CPP-123); the port itself is in
  * `bno08x_interface.hpp`.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef BNO08X_UART_INTERFACE_HPP
 #define BNO08X_UART_INTERFACE_HPP

@@ -2,7 +2,7 @@
  * @file bno08x_rvc.hpp
  * @brief The UART-RVC frame parser (DS p20 to p21): a byte scanner that finds 19-byte frames,
  * checks the checksum, skips the start-up banner and slides over false synchronisation.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef BNO08X_RVC_HPP
 #define BNO08X_RVC_HPP

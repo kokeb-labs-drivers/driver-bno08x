@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file bno08x_basic_example.cpp
  * @brief Start a BNO08x on I2C, enable the rotation vector at 50 Hz and log yaw, pitch and roll in

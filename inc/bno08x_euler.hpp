@@ -1,7 +1,7 @@
 /**
  * @file bno08x_euler.hpp
  * @brief Integer quaternion to Euler angle conversion (no floating point, no table).
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef BNO08X_EULER_HPP
 #define BNO08X_EULER_HPP

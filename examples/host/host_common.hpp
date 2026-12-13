@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_common.hpp
  * @brief What the host examples share: a simulated hub on a chosen link, and a few print helpers.

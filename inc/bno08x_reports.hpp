@@ -1,7 +1,7 @@
 /**
  * @file bno08x_reports.hpp
  * @brief The sensor input report layouts as data: one table drives every decode.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Each sensor report (RM S6.5, Figures 82 to 122) is a list of fields at fixed offsets. The table

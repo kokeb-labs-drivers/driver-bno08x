@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file limits_too_small.cpp
  * @brief Must NOT compile: `Limits` below the minimum sizes is rejected.

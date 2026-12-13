@@ -2,7 +2,7 @@
  * @file bno08x_shtp.hpp
  * @brief The SHTP frame engine: header codec, strict receive validation (rules V1 to V12),
  * the UART framer and the advertisement parser.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is independent of the bus and of the port. The link policies in `bno08x.hpp`

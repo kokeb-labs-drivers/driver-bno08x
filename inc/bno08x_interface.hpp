@@ -2,7 +2,7 @@
 /**
  * @file bno08x_interface.hpp
  * @brief The port of the BNO08x driver: the CRTP base, the four transports and the `HubPort` concept.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from
