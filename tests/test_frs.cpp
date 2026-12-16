@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_frs.cpp
  * @brief FRS read, write, erase, verify, statuses and metadata.

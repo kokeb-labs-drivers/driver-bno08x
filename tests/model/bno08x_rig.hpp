@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file bno08x_rig.hpp
  * @brief Ports for every transport that connect the driver to the hub model, a fault injector and

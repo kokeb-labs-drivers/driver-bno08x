@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file uart_rvc.cpp
  * @brief UART-RVC: the hub streams 19-byte frames on its own; the driver only listens.

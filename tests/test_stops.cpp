@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_stops.cpp
  * @brief Stop requests (a sensor switched off, `Reset()`, `HubSleep()`): never refused once

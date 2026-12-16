@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file ports.cpp
  * @brief The Porting page's SPI and UART ports, compiled by the host build (never run).

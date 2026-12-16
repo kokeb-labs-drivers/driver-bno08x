@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file optional_hook_wrong_signature.cpp
  * @brief Must NOT compile: an optional hook that is declared with the wrong signature is an error,

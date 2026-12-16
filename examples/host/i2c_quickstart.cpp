@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file i2c_quickstart.cpp
  * @brief Start a BNO085 on I2C, ask for the rotation vector at 50 Hz and print the angles.

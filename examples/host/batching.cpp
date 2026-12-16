@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file batching.cpp
  * @brief Let the hub collect samples for 100 ms and deliver them together; flush to get them early.

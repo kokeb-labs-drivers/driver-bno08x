@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file uart_shtp.cpp
  * @brief SHTP over UART (3 Mbit/s): the driver frames, escapes and paces the bytes itself.

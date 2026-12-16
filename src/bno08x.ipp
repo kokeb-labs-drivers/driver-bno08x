@@ -1,7 +1,7 @@
 /**
  * @file bno08x.ipp
  * @brief Implementation of `bno08x::Bno08x`; included at the end of `inc/bno08x.hpp`.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef BNO08X_IPP
 #define BNO08X_IPP

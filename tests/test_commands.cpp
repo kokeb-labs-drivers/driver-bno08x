@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_commands.cpp
  * @brief SH-2 commands: tare, calibration, DCD, counters, errors, oscillator, initialise, wheel,

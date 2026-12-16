@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_session.cpp
  * @brief Start-up, advertisement, product ID, hub restarts and recovery on the I2C transport.

@@ -2,7 +2,7 @@
  * @file bno08x_types.hpp
  * @brief Public types of the BNO08x driver: errors, `Result<T>`, configuration, events and the
  * integer unit helpers.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency. The driver is integer-only: sensor

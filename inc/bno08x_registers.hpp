@@ -2,7 +2,7 @@
  * @file bno08x_registers.hpp
  * @brief BNO08x protocol constants: SHTP channels, SH-2 report, command and record identifiers, the
  * report length table, Q points and the electrical and timing facts the driver relies on.
- * @copyright Copyright (c) 2026 The driver-bno08x authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The BNO08x has no register map: the host talks SHTP (framing) and SH-2 (reports, commands,

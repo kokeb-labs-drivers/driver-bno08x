@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-bno08x authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_spi.cpp
  * @brief SPI transport: WAKE handshake, duplex transfers, null headers, faults.
