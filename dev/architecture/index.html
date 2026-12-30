@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -1113,7 +1113,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a> <code>HubInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a> <code>HubInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1127,22 +1127,22 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/src/bno08x.ipp"><code>src/bno08x.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/src/bno08x.ipp"><code>src/bno08x.ipp</code></a></td>
 <td>The session state machine, the operation queue, the event queue, timing, errors</td>
 </tr>
 <tr>
 <td>Protocol</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_shtp.hpp"><code>inc/bno08x_shtp.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_rvc.hpp"><code>inc/bno08x_rvc.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_shtp.hpp"><code>inc/bno08x_shtp.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_rvc.hpp"><code>inc/bno08x_rvc.hpp</code></a></td>
 <td>SHTP framing and reassembly, the UART framing, the advertisement, the UART-RVC frames</td>
 </tr>
 <tr>
 <td>Definitions</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_types.hpp"><code>inc/bno08x_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_registers.hpp"><code>inc/bno08x_registers.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_reports.hpp"><code>inc/bno08x_reports.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_records.hpp"><code>inc/bno08x_records.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_types.hpp"><code>inc/bno08x_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_registers.hpp"><code>inc/bno08x_registers.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_reports.hpp"><code>inc/bno08x_reports.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_records.hpp"><code>inc/bno08x_records.hpp</code></a></td>
 <td><code>Error</code>, <code>Result</code>, <code>Config</code>, <code>Event</code>, the SH-2 constants, the table of report layouts, the FRS records</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a></td>
 <td>The CRTP base, the <code>HubPort</code> concept and its transport variants</td>
 </tr>
 <tr>
@@ -1152,7 +1152,7 @@
 </tr>
 <tr>
 <td>Helpers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_euler.hpp"><code>inc/bno08x_euler.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_kconfig.hpp"><code>inc/bno08x_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_euler.hpp"><code>inc/bno08x_euler.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_kconfig.hpp"><code>inc/bno08x_kconfig.hpp</code></a></td>
 <td>Integer quaternion to Euler; an optional <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1188,6 +1188,28 @@ timeouts. It never waits on the hub: a port hook that needs time (a stretching b
 <p>Participants, left to right: Your code, Bno08x, Your port and BNO08x. The steps run from top to bottom. Your code sends SetFeature(RotationVector, 10 ms) to Bno08x. Bno08x returns OpId to Your code. Bno08x sends I2cWrite(set feature cargo) to Your port. BNO08x returns H_INTN low to Your port. Your code sends Poll(now) to Bno08x. Bno08x sends IntAsserted(), I2cRead(header, rest) to Your port. A note over Bno08x says: reassemble, timestamp, decode. Bno08x returns Event Sensor on PopEvent() to Your code.</p>
 <p>Drawn from: <a href="../model/one-sample-through-the-layers.seq.yml"><code>docs/model/one-sample-through-the-layers.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-one-sample-through-the-layers-1" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>Bno08x</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+<li data-layer="hub"><span><b>BNO08x</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-one-sample-through-the-layers-1">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>Bno08x</strong>: <code>SetFeature(RotationVector, 10 ms)</code></p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>Bno08x</strong> answers <strong>Your code</strong> with <code>OpId</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Bno08x</strong> calls <strong>Your port</strong>: <code>I2cWrite(set feature cargo)</code></p></div>
+<div class="kb-tour__step" data-layer="hub port"><p><strong>BNO08x</strong> answers <strong>Your port</strong> with <code>H_INTN low</code></p></div>
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>Bno08x</strong>: <code>Poll(now)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Bno08x</strong> calls <strong>Your port</strong>: <code>IntAsserted(), I2cRead(header, rest)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Bno08x</strong> and <strong>Your port</strong>: reassemble, timestamp, decode</p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>Bno08x</strong> answers <strong>Your code</strong> with <code>Event Sensor on PopEvent()</code></p></div>
+</div>
+</div>
+</details>
+
 <h2 id="design-choices">Design choices<a class="headerlink" href="#design-choices" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>CRTP and concepts, not virtual functions.</strong> The port is a template parameter checked by the <code>HubPort</code> concept:
@@ -1215,23 +1237,23 @@ timeouts. It never waits on the hub: a port hook that needs time (a stretching b
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x.hpp"><code>inc/bno08x.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/src/bno08x.ipp"><code>src/bno08x.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/src/bno08x.ipp"><code>src/bno08x.ipp</code></a></td>
 </tr>
 <tr>
 <td>Framing and reassembly</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_shtp.hpp"><code>inc/bno08x_shtp.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_shtp.hpp"><code>inc/bno08x_shtp.hpp</code></a></td>
 </tr>
 <tr>
 <td>Report layouts and Q points</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_reports.hpp"><code>inc/bno08x_reports.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_reports.hpp"><code>inc/bno08x_reports.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/1b5213ec0716910d41b3fb64bf2b403a51cd1dfc/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-bno08x/blob/f47ecccf26914b76a42640a99fa8853bfddd34b9/inc/bno08x_interface.hpp"><code>inc/bno08x_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1358,7 +1380,7 @@ timeouts. It never waits on the hub: a port hook that needs time (a stretching b
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
