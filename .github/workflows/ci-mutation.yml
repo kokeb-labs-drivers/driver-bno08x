@@ -10,7 +10,7 @@ name: Mutation
 
 on:
   push:
-    branches: [main, 'ci/mutation-outside-gate']
+    branches: [main]
     paths:
       - 'inc/**'
       - 'src/**'
@@ -18,7 +18,7 @@ on:
       - CMakeLists.txt
       - .github/workflows/ci-mutation.yml
   pull_request:
-    branches: [main, 'ci/mutation-outside-gate']
+    branches: [main]
     paths:
       - 'inc/**'
       - 'src/**'
