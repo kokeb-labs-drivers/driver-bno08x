@@ -104,7 +104,8 @@ concept UartRxHooks = requires {
 
 /// The port declares something called `UartWriteByte`.
 template <typename Port>
-concept DeclaresUartWriteByte = requires(Port& port) { port.UartWriteByte(uint8_t{0}); };
+concept DeclaresUartWriteByte =
+    requires { &Port::UartWriteByte; } || requires(Port& port) { port.UartWriteByte(uint8_t{0}); };
 
 /// The port transmits one byte: `bool UartWriteByte(uint8_t) noexcept`.
 template <typename Port>
@@ -113,8 +114,9 @@ concept HasUartWriteByte =
 
 /// The port declares something called `UartWrite`.
 template <typename Port>
-concept DeclaresUartWrite =
-    requires(Port& port, const uint8_t* p) { port.UartWrite(p, std::size_t{0}); };
+concept DeclaresUartWrite = requires {
+  &Port::UartWrite;
+} || requires(Port& port, const uint8_t* p) { port.UartWrite(p, std::size_t{0}); };
 
 /// The port transmits a block: `bool UartWrite(const uint8_t*, std::size_t) noexcept`.
 template <typename Port>
