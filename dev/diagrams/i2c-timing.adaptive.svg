@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1335" viewBox="0 0 640 1335" role="img" aria-labelledby="i2c-timing-title i2c-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1335" viewBox="0 0 640 1335" role="img" aria-labelledby="i2c-timing-title i2c-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="i2c-timing-title">I2C timing of a read</title>
 <desc id="i2c-timing-desc">I2C timing of a BNO08x read: H_INTN low asks for attention, the host sends a start, the address with the read bit and gets the acknowledge, H_INTN rises after the address, and the read ends with a NAK and a stop.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -106,7 +106,7 @@
 <text x="385.9" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">ACK</text>
 <text x="452.4" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">NAK</text>
 <text x="502.2" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">stop</text>
-<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">H_INTN</text>
+<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">H_INTN</text>
 <rect x="248.9" y="233.8" width="8" height="34" rx="0" class="fk-f-canvas"/>
 <path d="M245.9 266.9 L251.9 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M253.9 266.9 L259.9 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
@@ -114,7 +114,7 @@
 <path d="M412.1 266.9 L418.1 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M420.1 266.9 L426.1 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="402.5" y="286.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tclid</text>
-<text x="32" y="338.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SCL</text>
+<text x="32" y="338.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SCL</text>
 <rect x="248.9" y="316.1" width="8" height="34" rx="0" class="fk-f-canvas"/>
 <path d="M245.9 349.1 L251.9 317.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M253.9 349.1 L259.9 317.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
@@ -123,7 +123,7 @@
 <path d="M420.1 349.1 L426.1 317.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="209" y="386.3" font-size="14" font-weight="700" class="fk-f-ink">thigh</text>
 <text x="325.4" y="386.3" font-size="14" font-weight="700" class="fk-f-ink">tlow</text>
-<text x="32" y="420.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDA</text>
+<text x="32" y="420.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDA</text>
 <text x="186.4" y="420.3" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">A6</text>
 <text x="219.6" y="420.3" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">A5</text>
 <text x="286.1" y="420.3" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">A1</text>
@@ -140,39 +140,39 @@
 <text x="508.2" y="468.5" font-size="14" font-weight="700" class="fk-f-ink">tsusp</text>
 <text x="535.5" y="484.8" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tbf</text>
 <text x="32" y="532.1" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="568.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">fSCL</text>
+<text x="32" y="568.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">fSCL</text>
 <text x="608" y="568.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 400 kHz</text>
 <text x="32" y="588.8" font-size="15" class="fk-f-ink2">SCL clock frequency</text>
 <text x="32" y="608.9" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="641.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">thst</text>
+<text x="32" y="641.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">thst</text>
 <text x="608" y="641.4" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0.6 µs</text>
 <text x="32" y="661.6" font-size="15" class="fk-f-ink2">Hold time for a start condition</text>
 <text x="32" y="681.8" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="714.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">thigh</text>
+<text x="32" y="714.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">thigh</text>
 <text x="608" y="714.2" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0.6 µs</text>
 <text x="32" y="734.5" font-size="15" class="fk-f-ink2">SCL high period</text>
 <text x="32" y="754.6" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="787.1" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tlow</text>
+<text x="32" y="787.1" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tlow</text>
 <text x="608" y="787.1" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 1.3 µs</text>
 <text x="32" y="807.3" font-size="15" class="fk-f-ink2">SCL low period</text>
 <text x="32" y="827.5" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="859.9" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tsu</text>
+<text x="32" y="859.9" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tsu</text>
 <text x="608" y="859.9" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0.1 µs</text>
 <text x="32" y="880.2" font-size="15" class="fk-f-ink2">SDA setup time</text>
 <text x="32" y="900.3" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="932.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">th</text>
+<text x="32" y="932.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">th</text>
 <text x="608" y="932.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0 µs</text>
 <text x="32" y="953" font-size="15" class="fk-f-ink2">SDA hold time</text>
 <text x="32" y="973.2" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="1005.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tsusp</text>
+<text x="32" y="1005.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tsusp</text>
 <text x="608" y="1005.6" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0.6 µs</text>
 <text x="32" y="1025.9" font-size="15" class="fk-f-ink2">Setup time for a stop condition</text>
 <text x="32" y="1046" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="1078.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tbf</text>
+<text x="32" y="1078.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tbf</text>
 <text x="608" y="1078.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 1.3 µs</text>
 <text x="32" y="1098.7" font-size="15" class="fk-f-ink2">Idle time between accesses</text>
 <text x="32" y="1118.9" font-size="14" class="fk-f-muted">Datasheet 6.5.1 I2C Timing, p. 46</text>
-<text x="32" y="1151.3" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclid</text>
+<text x="32" y="1151.3" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclid</text>
 <text x="608" y="1151.3" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 10 µs</text>
 <text x="32" y="1171.6" font-size="15" class="fk-f-ink2">I2C address recognised to H_INTN deasserted</text>
 <text x="32" y="1191.7" font-size="14" class="fk-f-muted">Datasheet 6.5.4 Interrupt timing, p. 48</text>
