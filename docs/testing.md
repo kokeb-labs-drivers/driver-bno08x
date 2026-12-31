@@ -32,6 +32,7 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_variants.cpp`](../tests/test_variants.cpp), [`test_conformance.cpp`](../tests/test_conformance.cpp) | The chip differences and the conformance cases of the ambiguities |
 | [`tests/test_errors.cpp`](../tests/test_errors.cpp) | The base `Error` values are 0 to 9; every chip-specific value is returned by some call; invalid input |
 | [`tests/test_units.cpp`](../tests/test_units.cpp), [`test_version.cpp`](../tests/test_version.cpp), [`test_kconfig.cpp`](../tests/test_kconfig.cpp) | Unit helpers and the Euler conversion, the version getters, `KconfigDefaults()` |
+| [`tests/test_documented.cpp`](../tests/test_documented.cpp) | Documented figures and limits: defaults, range ends and refusals |
 | [`tests/compile_fail/`](../tests/compile_fail/not_a_port.cpp) | Code that must not compile, each for its `EXPECT:` diagnostic: a class that is not a port, a missing hook, a hook without `noexcept` or with a narrowed parameter, a wrong optional hook, a `Limits` that is too small |
 | [`tests/fuzz/`](../tests/fuzz/fuzz_bno08x.cpp) | The fuzz target; CTest replays its corpus (`bno08x_fuzz_bno08x_corpus`), see below |
 | [`examples/host/`](../examples/host/README.md) | Every host example, built with the test flags and run (`bno08x_example_<name>`) |
