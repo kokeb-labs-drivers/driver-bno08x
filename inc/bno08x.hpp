@@ -62,33 +62,38 @@ namespace detail {
 
 /// The port declares something called `SetReset`.
 template <typename Port>
-concept DeclaresSetReset = requires(Port& port) { port.SetReset(true); };
+concept DeclaresSetReset =
+    requires { &Port::SetReset; } || requires(Port& port) { port.SetReset(true); };
 /// The port drives NRST: `bool SetReset(bool level) noexcept`.
 template <typename Port>
 concept HasSetReset = requires { ExactHook<Port, bool(bool) noexcept>::Take(&Port::SetReset); };
 /// The port declares something called `SetBootn`.
 template <typename Port>
-concept DeclaresSetBootn = requires(Port& port) { port.SetBootn(true); };
+concept DeclaresSetBootn =
+    requires { &Port::SetBootn; } || requires(Port& port) { port.SetBootn(true); };
 /// The port drives BOOTN: `bool SetBootn(bool level) noexcept`.
 template <typename Port>
 concept HasSetBootn = requires { ExactHook<Port, bool(bool) noexcept>::Take(&Port::SetBootn); };
 /// The port declares something called `TakeIntTimestamp`.
 template <typename Port>
-concept DeclaresTakeIntTimestamp =
-    requires(Port& port, uint32_t& us) { port.TakeIntTimestamp(us); };
+concept DeclaresTakeIntTimestamp = requires {
+  &Port::TakeIntTimestamp;
+} || requires(Port& port, uint32_t& us) { port.TakeIntTimestamp(us); };
 /// The port captures H_INTN edges: `bool TakeIntTimestamp(uint32_t&) noexcept`.
 template <typename Port>
 concept HasTakeIntTimestamp =
     requires { ExactHook<Port, bool(uint32_t&) noexcept>::Take(&Port::TakeIntTimestamp); };
 /// The port declares something called `IntAsserted`.
 template <typename Port>
-concept DeclaresIntAsserted = requires(Port& port) { port.IntAsserted(); };
+concept DeclaresIntAsserted =
+    requires { &Port::IntAsserted; } || requires(Port& port) { port.IntAsserted(); };
 /// The port reads H_INTN: `bool IntAsserted() noexcept`.
 template <typename Port>
 concept HasIntAsserted = requires { ExactHook<Port, bool() noexcept>::Take(&Port::IntAsserted); };
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 /// The port takes log lines: `void Log(LogLevel, const char*) noexcept`.
 template <typename Port>
 concept HasLog =

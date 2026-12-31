@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `SetReset()`, `SetBootn()`, `TakeIntTimestamp()`, `IntAsserted()`, `Log()`, `UartWriteByte()` or `UartWrite()`
+  hook with the wrong parameters is a compile error. It was taken for a missing hook and never called. A port with
+  such a member under a hook's name must correct its signature or rename it.
+
 ### Added
 
 - BNO08x driver, first version: the BNO080, BNO085 and BNO086 smart sensor hubs through one `Bno08x<Port, Limits>`
