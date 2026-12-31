@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="784" viewBox="0 0 640 784" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="784" viewBox="0 0 640 784" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="uart-timing-title">UART-SHTP character</title>
 <desc id="uart-timing-desc">One UART-SHTP character from the BNO08x: H_INTN falls shortly before the start bit, eight data bits follow least significant first and the stop bit, and H_INTN rises before the transmission ends.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-strong:#64748B;--fk-slate-text:#334155;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-strong:#64748B;--fk-slate-text:#334155;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -74,7 +74,7 @@
 <text x="219.6" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">start</text>
 <text x="369.2" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">8 data bits, LSB first</text>
 <text x="518.9" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">stop</text>
-<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">H_INTN</text>
+<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">H_INTN</text>
 <rect x="182.4" y="233.8" width="8" height="34" rx="0" class="fk-f-canvas"/>
 <path d="M179.4 266.9 L185.4 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M187.4 266.9 L193.4 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
@@ -83,7 +83,7 @@
 <path d="M553.1 266.9 L559.1 234.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="169.7" y="286.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tiatx</text>
 <text x="502.2" y="286.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tidia</text>
-<text x="32" y="338.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">TX</text>
+<text x="32" y="338.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">TX</text>
 <text x="252.9" y="338.1" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D0</text>
 <text x="286.1" y="338.1" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D1</text>
 <text x="319.4" y="338.1" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D2</text>
@@ -99,23 +99,23 @@
 <path d="M545.1 349.1 L551.1 317.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M553.1 349.1 L559.1 317.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="32" y="381.5" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="417.9" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
+<text x="32" y="417.9" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
 <text x="608" y="417.9" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 3 Mbit/s</text>
 <text x="32" y="438.2" font-size="15" class="fk-f-ink2">UART-SHTP bit rate, 8 data bits, 1 stop bit, no parity</text>
 <text x="32" y="458.3" font-size="14" class="fk-f-muted">Datasheet 1.2.3.1 UART operation, p. 17</text>
-<text x="32" y="490.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tgap</text>
+<text x="32" y="490.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tgap</text>
 <text x="608" y="490.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 100 µs</text>
 <text x="32" y="511" font-size="15" class="fk-f-ink2">Gap between bytes from the host to the hub</text>
 <text x="32" y="531.2" font-size="14" class="fk-f-muted">Datasheet 1.2.3.1 UART operation, p. 17</text>
-<text x="32" y="563.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tiatx</text>
+<text x="32" y="563.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tiatx</text>
 <text x="608" y="563.6" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 7.7 µs</text>
 <text x="32" y="583.9" font-size="15" class="fk-f-ink2">H_INTN assert to UART transmission</text>
 <text x="32" y="604" font-size="14" class="fk-f-muted">Datasheet 6.5.4 Interrupt timing, p. 48</text>
-<text x="32" y="636.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tidia</text>
+<text x="32" y="636.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tidia</text>
 <text x="608" y="636.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 1 µs</text>
 <text x="32" y="656.7" font-size="15" class="fk-f-ink2">H_INTN deassertion to H_INTN reassert</text>
 <text x="32" y="676.9" font-size="14" class="fk-f-muted">Datasheet 6.5.4 Interrupt timing, p. 48</text>
-<text x="32" y="709.3" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
+<text x="32" y="709.3" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
 <text x="608" y="709.3" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 115200 bit/s</text>
 <text x="32" y="729.6" font-size="15" class="fk-f-ink2">UART-RVC bit rate, 8 data bits, 1 stop bit, no parity</text>
 <text x="32" y="749.7" font-size="14" class="fk-f-muted">Datasheet 1.2.5.1 UART-RVC operation, p. 21</text>
