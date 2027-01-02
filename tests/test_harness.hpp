@@ -13,6 +13,7 @@
 #include <cinttypes>
 #include <cstdint>
 #include <cstdio>
+#include <string>
 
 namespace ut {
 
@@ -58,6 +59,20 @@ inline void ReportFailureValues(const char* file, int32_t line, const char* what
               static_cast<long long>(a), static_cast<long long>(b));
 }
 
+/// Reports the failure of `CHECK_STR` with both strings.
+inline void CheckString(const char* file, int32_t line, const char* what, const std::string& a,
+                        const std::string& b) {
+  if (a != b) {
+    std::string message = what;
+    message += ": '";
+    message += a;
+    message += "' vs '";
+    message += b;
+    message += "'";
+    ReportFailure(file, line, message.c_str());
+  }
+}
+
 } // namespace ut
 
 #define UT_CONCAT2(a, b) a##b
@@ -88,6 +103,9 @@ inline void ReportFailureValues(const char* file, int32_t line, const char* what
                                 static_cast<int64_t>(ut_b));                                       \
     }                                                                                              \
   } while (0)
+
+/// Non-fatal equality check of two strings.
+#define CHECK_STR(a, b) ::ut::CheckString(__FILE__, __LINE__, #a " == " #b, (a), (b))
 
 /// Fatal check: stop the current test case.
 #define REQUIRE(cond)                                                                              \

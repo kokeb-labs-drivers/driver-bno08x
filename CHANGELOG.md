@@ -14,6 +14,9 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Tests of the report and sensor tables, of the request and reply bytes, limits and edges. Mutation testing is now a
+  check of the CI gate at the standard level (80 % kill rate); mutants that cannot change behaviour are listed with
+  their reason in `_config/mutation-equivalents.yml`.
 - BNO08x driver, first version: the BNO080, BNO085 and BNO086 smart sensor hubs through one `Bno08x<Port, Limits>`
   class over I2C, SPI, UART with SHTP framing and the stand-alone UART-RVC mode; non-blocking `Begin()` and
   `Poll()`; every sensor report the CEVA documents define as a typed event; calibration, tare, reorientation and
