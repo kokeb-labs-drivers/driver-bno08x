@@ -1,0 +1,54 @@
+---
+# Mutants that cannot change what the unit tests observe, each with its reason (ci-tools ru-mutation,
+# `equivalents_file`). An id that no longer matches a mutant fails the run: remove it with the code.
+equivalent:
+  - id: m-416d501fa0aa
+    reason: "bno08x.hpp:59 lcr-and: relaxes a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-815104eb3e8a
+    reason: "bno08x.hpp:59 lcr-and: relaxes a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-85c7348a1312
+    reason: "bno08x.hpp:59 lcr-and: relaxes a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-f8da18d5fe45
+    reason: "bno08x.hpp:59 lcr-and: relaxes a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-5a0e6c3f385b
+    reason: "bno08x.hpp:66 bool-true: edits the value in an unevaluated requires-expression: only its type is used"
+  - id: m-9ece07865e08
+    reason: "bno08x.hpp:73 bool-true: edits the value in an unevaluated requires-expression: only its type is used"
+  - id: m-03b5c8a46abe
+    reason: "bno08x_registers.hpp:242 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-f0f3f1c29165
+    reason: "bno08x_registers.hpp:242 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-078994311d95
+    reason: "bno08x_reports.hpp:45 const: raises the field capacity: no layout or reader goes past its own count"
+  - id: m-0e5ef37c24da
+    reason: "bno08x_reports.hpp:89 const: edits the step of a run of one field, which is never used"
+  - id: m-02e37314007c
+    reason: "bno08x_reports.hpp:91 const: asks for one more field in a run of which only the first 13 are read"
+  - id: m-a70ddd363565
+    reason: "bno08x_reports.hpp:105 const: edits the step of a run of one field, which is never used"
+  - id: m-e04fd4082c4e
+    reason: "bno08x_reports.hpp:119 const: edits the step of a run of one field, which is never used"
+  - id: m-2d24a2d26f1f
+    reason: "bno08x_reports.hpp:120 const: edits the step of a run of one field, which is never used"
+  - id: m-b305ab69ac3e
+    reason: "bno08x_reports.hpp:122 const: edits the step of a run of one field, which is never used"
+  - id: m-c82afde4de6a
+    reason: "bno08x_reports.hpp:125 const: edits the step of a run of one field, which is never used"
+  - id: m-9e7a2403d24c
+    reason: "bno08x_reports.hpp:126 const: edits the step of a run of one field, which is never used"
+  - id: m-f005919b08c1
+    reason: "bno08x_reports.hpp:128 const: edits the step of a run of one field, which is never used"
+  - id: m-7b87d7b2b698
+    reason: "bno08x_reports.hpp:132 const: edits the step of a run of one field, which is never used"
+  - id: m-81cb0245abdc
+    reason: "bno08x_reports.hpp:138 const: edits the step of a run of one field, which is never used"
+  - id: m-0482484a61cf
+    reason: "bno08x_reports.hpp:150 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-75ec39c016bf
+    reason: "bno08x_reports.hpp:150 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-7f20d7982e6c
+    reason: "bno08x_reports.hpp:181 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-e1feefa2c19f
+    reason: "bno08x_reports.hpp:181 const: makes the row table longer: the added rows are all zero and set entry 0 to the zero it already holds"
+  - id: m-b83efbc4a019
+    reason: "bno08x.ipp:14 const: makes the row table longer: the added row is all zero, and a length of 0 is what an unknown ID gets"

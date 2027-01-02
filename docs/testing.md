@@ -33,6 +33,9 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_errors.cpp`](../tests/test_errors.cpp) | The base `Error` values are 0 to 9; every chip-specific value is returned by some call; invalid input |
 | [`tests/test_units.cpp`](../tests/test_units.cpp), [`test_version.cpp`](../tests/test_version.cpp), [`test_kconfig.cpp`](../tests/test_kconfig.cpp) | Unit helpers and the Euler conversion, the version getters, `KconfigDefaults()` |
 | [`tests/test_documented.cpp`](../tests/test_documented.cpp) | Documented figures and limits: defaults, range ends and refusals |
+| [`tests/test_tables.cpp`](../tests/test_tables.cpp) | The report, sensor and register tables, enum numbers, defaults and the orientation arithmetic |
+| [`tests/test_wire_values.cpp`](../tests/test_wire_values.cpp) | Every field of metadata records and replies, command parameters, feature flags |
+| [`tests/test_parsers.cpp`](../tests/test_parsers.cpp) | Report layouts, the advertisement and UART-RVC scanners, queue and time limits, control-channel reports |
 | [`tests/compile_fail/`](../tests/compile_fail/not_a_port.cpp) | Code that must not compile, each for its `EXPECT:` diagnostic: a class that is not a port, a missing hook, a hook without `noexcept` or with a narrowed parameter, a wrong optional hook, a `Limits` that is too small |
 | [`tests/fuzz/`](../tests/fuzz/fuzz_bno08x.cpp) | The fuzz target; CTest replays its corpus (`bno08x_fuzz_bno08x_corpus`), see below |
 | [`examples/host/`](../examples/host/README.md) | Every host example, built with the test flags and run (`bno08x_example_<name>`) |
@@ -98,6 +101,7 @@ fails when a value is over the limits of this repository's assurance level, `hig
 | Line coverage | GCC 14 `--coverage -O0`, every CTest, gcovr 8.7 `--merge-lines` (a template's lines count once across its instances), `--exclude-unreachable-branches --exclude-throw-branches` | at least 85 % |
 | Branch coverage | same run | at least 75 % |
 | MC/DC | GCC `-fcondition-coverage`, same run | measured, reported in the step summary |
+| Mutation kill rate | ci-tools `ru-mutation`, generated one-edit mutants of `inc/` and `src/`, unit tests only; equivalents in `_config/mutation-equivalents.yml` | at least 80 % |
 | Sanitizers | Clang, `-fsanitize=address,undefined -fno-sanitize-recover=all`, every CTest | no report |
 | Fuzzing | libFuzzer with ASan and UBSan, 120 s per target | no broken promise |
 
