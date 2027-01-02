@@ -1066,6 +1066,9 @@ affected API.</p>
 </ul>
 <h3 id="added">Added<a class="headerlink" href="#added" title="Permanent link">&para;</a></h3>
 <ul>
+<li>Tests of the report and sensor tables, of the request and reply bytes, limits and edges. Mutation testing is now a
+  check of the CI gate at the standard level (80 % kill rate); mutants that cannot change behaviour are listed with
+  their reason in <code>_config/mutation-equivalents.yml</code>.</li>
 <li>BNO08x driver, first version: the BNO080, BNO085 and BNO086 smart sensor hubs through one <code>Bno08x&lt;Port, Limits&gt;</code>
   class over I2C, SPI, UART with SHTP framing and the stand-alone UART-RVC mode; non-blocking <code>Begin()</code> and
   <code>Poll()</code>; every sensor report the CEVA documents define as a typed event; calibration, tare, reorientation and
